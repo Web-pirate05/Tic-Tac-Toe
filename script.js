@@ -38,8 +38,8 @@ function Player(name, marker) { return {name, marker}; }
 
 const GameController = function(player1Name, player2Name){
     const gameboard = Gameboard();
-    const player1 = Player(player1Name, "X");
-    const player2 = Player(player2Name, "O");
+    const player1 = Player(player1Name, "❌");
+    const player2 = Player(player2Name, "⭕");
 
     let currentPlayer = player1;
     let gameOver = false;

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <form>
+        <p>
+            <label for="player1">Enter Player1 name: </label>
+            <input type="text" id="player1">
+        </p>
+
+        <p>
+            <label for="player2">Enter Player2 name: </label>
+            <input type="text" id="player2">
+        </p>
+
+        <p><button type="submit">submit</button></p>
+    </form>
+
+    <dialog>
+        <div id="box">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <p><button id="reset">reset</button></p>
+
+        <p><button id="close">close</button></p>
+    </dialog>
+</body>
+</html>
